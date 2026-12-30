@@ -61,6 +61,7 @@ Public repos only. The bigger stuff is behind someone else's login.
 ## Latest writing
 
 <!-- BLOG:START -->
+- [How I Built a Software Factory on My Homelab](https://buckbrady.com/blog/building-a-software-factory/) <sub>Dec 29, 2026</sub>
 - [Composable: Orchestrating Docker Compose Without the Boilerplate](https://buckbrady.com/blog/composable-launch/) <sub>Apr 18, 2026</sub>
 - [From Tooling Fatigue to 'Mise en Place': Consolidating My Dev Stack](https://buckbrady.com/blog/from-tooling-fatigue-to-mise/) <sub>Feb 26, 2026</sub>
 <!-- BLOG:END -->
